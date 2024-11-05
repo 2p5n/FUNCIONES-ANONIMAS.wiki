@@ -13,24 +13,29 @@ Sintaxis de las funciones Lambda:
 
 (Valor: Tipo del Valor) => Calculo
 ***
-Ejemplo 1 - Suma
-
 (x: Int, y: Int) => x + y
-
 ***
-Ejemplo 2 - Producto
+### Ejemplo - Producto
 
-Al tener la siguiente función, puede ser transformada a una función lambda
+La siguiente función, puede ser transformada a una función lambda,
 
-def f(n: Int) = (1 to n).product
+def product(n: Int) = (1 to n).product
 
-A lo cual tendriamos:
+A lo cual tendríamos,
 
 val product = (n: Int) => (1 to n).product
 
 ## Conclusión
 
-Las funciones lambda en Scala son más concisas que las funciones normales y son ideales para operaciones rápidas y específicas. Por ejemplo, en lugar de definir una función normal para sumar los números de 1 a n como def sum(n: Int) = (1 to n).sum, una lambda logra lo mismo de forma más compacta: val sum = (n: Int) => (1 to n).sum. Del mismo modo, para calcular el producto de 1 a n, en lugar de usar def product(n: Int) = (1 to n).product, una lambda equivalente sería val product = (n: Int) => (1 to n).product. En resumen, las lambdas permiten un código más breve y expresivo, especialmente útil al manipular colecciones.
+Las funciones lambda son más concisas que las funciones normales y son ideales para operaciones rápidas y específicas. Por ejemplo, en lugar de definir una función normal para sumar los números de 1 a n como 
+
+* def sum(n: Int) = (1 to n).sum, 
+
+una función lambda logra lo mismo de una forma más compacta: 
+
+* val sum = (n: Int) => (1 to n).sum. Del mismo modo,
+
+En resumen, las funciones lambdas permiten un código más breve y flexible, especialmente útil para tener operaciones puntuales.
 
 
 
